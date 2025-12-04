@@ -1,0 +1,10 @@
+#zone {
+    width: 200px;
+    height: 100px;
+    background-color: lightcoral;
+}
+
+#compter {
+    background-color: yellow;
+    padding : 5px;
+}
